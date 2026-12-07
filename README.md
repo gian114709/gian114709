@@ -66,3 +66,9 @@ Disponible para oportunidades de e-commerce, análisis de datos, automatización
 
 [Contactarme por LinkedIn](https://www.linkedin.com/in/gian-franco-oliva-0617a818b/)
 
+## Código de los proyectos
+
+- [Pixel Place Web: HTML, CSS, JavaScript y WebGL](https://github.com/gian114709/pixel-place-web)
+- [Automatizaciones de Sheets: ventas, publicidad, Amazon y demanda](https://github.com/gian114709/sheets-ecommerce-automations)
+
+Versiones públicas sin bases comerciales ni identificadores reales de cuentas.
