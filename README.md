@@ -1,0 +1,47 @@
+# Gian Franco Oliva
+
+### E-commerce · Data Analytics · Desarrollo de Software
+
+Conecto la operación de marketplaces con el análisis de datos y la programación. Trabajo con catálogos, publicaciones, stock, precios y publicidad; transformo esa experiencia de negocio en reportes, automatizaciones y herramientas prácticas.
+
+[**Explorar mi portfolio**](https://gian-oliva-datos-desarrollo.gianoliva9.chatgpt.site/) · [**LinkedIn**](https://www.linkedin.com/in/gian-franco-oliva-0617a818b/)
+
+## Mi enfoque
+
+- **E-commerce:** gestión de múltiples cuentas y catálogos de más de 10.000 SKUs; experiencia en Mercado Libre y Tiendanube, y conocimientos de Amazon.
+- **Datos:** organización y análisis de información comercial con Excel, Power Query, Power BI, Python y SQL.
+- **Software:** formación en Desarrollo de Software en UTN y proyectos prácticos de procesamiento de documentos, inventario y automatización.
+- **IA aplicada:** desarrollo asistido con Codex, Claude y Gemini, con foco en definir el problema, revisar resultados y validar soluciones.
+
+## Proyecto destacado
+
+### Sales Lab & Portfolio interactivo
+
+Dashboard de ventas con filtros, indicadores comerciales y exportación CSV; análisis demostrativo de publicidad con revenue, spend, ROAS y ACOS; pipeline reproducible con Python y SQLite; interfaz con escenas 3D en Three.js.
+
+[Ver la demo](https://gian-oliva-datos-desarrollo.gianoliva9.chatgpt.site/#dashboard) · [Explorar el código](https://github.com/gian114709/portfolio-data-ecommerce)
+
+Los datos publicados son sintéticos. No se incluyen bases de clientes ni información comercial confidencial.
+
+## Herramientas
+
+| Área | Herramientas |
+| --- | --- |
+| Datos y reporting | Excel · Power Query · Power BI · SQL/MySQL · SQLite |
+| Programación | Python · JavaScript · Google Apps Script · C#/.NET · Git |
+| E-commerce | Mercado Libre · Tiendanube · WooCommerce · Amazon |
+| Operación y análisis | UpSeller · Nubimetrics · Contabilium · EcomExperts |
+| Publicidad y logística | Mercado Ads · Meta Ads · Full · conocimientos de FBA |
+| Colaboración | Slack · Notion |
+
+## Otros trabajos
+
+- [Pixel Place Web](https://pixel-place-web-garage.gianoliva9.chatgpt.site/): proyecto web vinculado al comercio digital.
+- [Práctica de redes en Python](https://github.com/gian114709/actividad): sockets TCP y threading.
+- [Trabajo práctico integrador](https://github.com/gian114709/TP-integrador): proyecto académico en Python.
+
+## Contacto
+
+Disponible para oportunidades de e-commerce, análisis de datos, automatización y desarrollo junior, en modalidad remota desde Argentina.
+
+[Contactarme por LinkedIn](https://www.linkedin.com/in/gian-franco-oliva-0617a818b/)
