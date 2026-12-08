@@ -72,3 +72,9 @@ Disponible para oportunidades de e-commerce, análisis de datos, automatización
 - [Automatizaciones de Sheets: ventas, publicidad, Amazon y demanda](https://github.com/gian114709/sheets-ecommerce-automations)
 
 Versiones públicas sin bases comerciales ni identificadores reales de cuentas.
+
+
+## Automatización aplicada
+
+- [PDF Inbound Automation](https://github.com/gian114709/pdf-inbound-automation): extracción y validación de documentos, cálculo de packs, reportes PDF y control SQLite. Incluye cinco pruebas automatizadas con datos ficticios.
+- [Marketplace Listing Auditor](https://github.com/gian114709/marketplace-listing-auditor): revisión de títulos y vendedores, navegación con Playwright, interfaz PySide6 y exportación Excel. Incluye siete pruebas locales y configuración de demostración.
